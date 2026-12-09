@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/nexhq/hq-tools/main/schema/tools.schema.json",
-  "lastUpdated": "2026-12-08T09:17:31ZZ",
+  "lastUpdated": "2026-12-09T08:55:19ZZ",
   "organization": "nexhq",
   "tools": [
     {
