@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/nexhq/hq-tools/main/schema/tools.schema.json",
-  "lastUpdated": "2026-12-28T04:09:47ZZ",
+  "lastUpdated": "2026-12-29T05:30:12ZZ",
   "organization": "nexhq",
   "tools": [
     {
@@ -169,6 +169,32 @@
       "repository": "https://github.com/nexhq/arp-table",
       "runtime": {
         "type": "bash"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
+      "description": "Uses Whisper model to transcribe audio files",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.audio-trans",
+      "keywords": [
+        "forensics",
+        "audio",
+        "transcription"
+      ],
+      "license": "MIT",
+      "name": "audio-trans",
+      "repository": "https://github.com/nexhq/audio-trans",
+      "runtime": {
+        "type": "python"
       },
       "version": "1.0.0"
     },
@@ -756,6 +782,34 @@
         "default": "python main.py",
         "install": "pip install -r requirements.txt"
       },
+      "description": "Parses Windows Event Logs (Security/System) for forensic analysis.",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.event-log",
+      "keywords": [
+        "forensics",
+        "windows",
+        "eventlog",
+        "security",
+        "dfir"
+      ],
+      "license": "MIT",
+      "name": "event-log",
+      "repository": "https://github.com/nexhq/event-log",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
       "description": "Zips specific folders with password and hash manifest",
       "entrypoint": "main.py",
       "id": "0xkiraa.evidence-bag",
@@ -888,6 +942,32 @@
         "default": "python main.py",
         "install": "pip install -r requirements.txt"
       },
+      "description": "Scans raw disk space for specific file headers (JPG, PDF, etc)",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.file-carve",
+      "keywords": [
+        "forensics",
+        "carving",
+        "recovery"
+      ],
+      "license": "MIT",
+      "name": "file-carve",
+      "repository": "https://github.com/nexhq/file-carve",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
       "description": "Parses Firefox places.sqlite for history, bookmarks, and visit types.",
       "entrypoint": "main.py",
       "id": "0xkiraa.firefox-dump",
@@ -927,6 +1007,32 @@
       "license": "MIT",
       "name": "form-data",
       "repository": "https://github.com/nexhq/form-data",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
+      "description": "Lists files in local Google Drive cache database",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.gdrive-list",
+      "keywords": [
+        "forensics",
+        "gdrive",
+        "cloud"
+      ],
+      "license": "MIT",
+      "name": "gdrive-list",
+      "repository": "https://github.com/nexhq/gdrive-list",
       "runtime": {
         "type": "python"
       },
@@ -1083,6 +1189,32 @@
       "license": "MIT",
       "name": "insta-cache",
       "repository": "https://github.com/nexhq/insta-cache",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
+      "description": "Scans filesystem for Indicators of Compromise",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.ioc-finder",
+      "keywords": [
+        "forensics",
+        "ioc",
+        "threat-hunting"
+      ],
+      "license": "MIT",
+      "name": "ioc-finder",
+      "repository": "https://github.com/nexhq/ioc-finder",
       "runtime": {
         "type": "python"
       },
@@ -1265,6 +1397,32 @@
       "license": "MIT",
       "name": "loc-history",
       "repository": "https://github.com/nexhq/loc-history",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
+      "description": "Identifies device manufacturer from MAC addresses",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.mac-vendor",
+      "keywords": [
+        "network",
+        "mac",
+        "vendor"
+      ],
+      "license": "MIT",
+      "name": "mac-vendor",
+      "repository": "https://github.com/nexhq/mac-vendor",
       "runtime": {
         "type": "python"
       },
@@ -1600,6 +1758,32 @@
       "license": "MIT",
       "name": "nex-watch",
       "repository": "https://github.com/0xkiraa/nex-watch",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
+      "description": "Scans for and mounts open NFS shares.",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.nfs-mount",
+      "keywords": [
+        "nfs",
+        "share",
+        "mount"
+      ],
+      "license": "MIT",
+      "name": "nfs-mount",
+      "repository": "https://github.com/0xkiraa/nfs-mount",
       "runtime": {
         "type": "python"
       },
@@ -2185,6 +2369,32 @@
         "default": "python main.py",
         "install": "pip install -r requirements.txt"
       },
+      "description": "Runs OCR on screenshot images found on drive",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.screenshot-ocr",
+      "keywords": [
+        "forensics",
+        "ocr",
+        "screenshots"
+      ],
+      "license": "MIT",
+      "name": "screenshot-ocr",
+      "repository": "https://github.com/nexhq/screenshot-ocr",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
       "description": "Extracts search engine queries from URL history",
       "entrypoint": "main.py",
       "id": "0xkiraa.search-terms",
@@ -2289,6 +2499,32 @@
         "default": "python main.py",
         "install": "pip install -r requirements.txt"
       },
+      "description": "Parses the Application Compatibility Cache (ShimCache)",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.shim-cache",
+      "keywords": [
+        "forensics",
+        "windows",
+        "execution"
+      ],
+      "license": "MIT",
+      "name": "shim-cache",
+      "repository": "https://github.com/nexhq/shim-cache",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
       "description": "Verifies digital signatures of system files",
       "entrypoint": "main.py",
       "id": "0xkiraa.sig-check",
@@ -2300,6 +2536,32 @@
       "license": "MIT",
       "name": "sig-check",
       "repository": "https://github.com/nexhq/sig-check",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
+      "description": "Decrypts Signal Desktop database if local key present",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.signal-desktop",
+      "keywords": [
+        "forensics",
+        "chat",
+        "signal"
+      ],
+      "license": "MIT",
+      "name": "signal-desktop",
+      "repository": "https://github.com/nexhq/signal-desktop",
       "runtime": {
         "type": "python"
       },
@@ -2560,6 +2822,32 @@
       "license": "MIT",
       "name": "sys-info-hash",
       "repository": "https://github.com/0xkiraa/sys-info-hash",
+      "runtime": {
+        "type": "python"
+      },
+      "version": "1.0.0"
+    },
+    {
+      "$schema": "https://raw.githubusercontent.com/nexhq/nex/main/registry/schema/package.schema.json",
+      "author": {
+        "github": "0xkiraa",
+        "name": "0xkiraa"
+      },
+      "commands": {
+        "default": "python main.py",
+        "install": "pip install -r requirements.txt"
+      },
+      "description": "Extracts images/videos from Telegram Desktop cache",
+      "entrypoint": "main.py",
+      "id": "0xkiraa.telegram-cache",
+      "keywords": [
+        "forensics",
+        "chat",
+        "telegram"
+      ],
+      "license": "MIT",
+      "name": "telegram-cache",
+      "repository": "https://github.com/nexhq/telegram-cache",
       "runtime": {
         "type": "python"
       },
